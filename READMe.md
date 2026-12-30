@@ -7,7 +7,7 @@ A collection of simple command-line Python scripts built in Pydroid 3 by a 16-ye
 
 - **`loan_checker.py`** — Checks whether a user is eligible for a loan based on age, income, credit score, and student status.
 
-- **`[Calculator]`** — A basic calculator with Addition (+), Subtraction (-), Multiplication (*), Division (/) and Exponentiation (^).
+- **`calculator.py`** — A basic calculator with Addition (+), Subtraction (-), Multiplication (*), Division (/) and Exponentiation (^).
 
 ## How to Run
 

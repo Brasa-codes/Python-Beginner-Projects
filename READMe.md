@@ -17,7 +17,7 @@ A collection of simple command-line Python scripts built in Pydroid 3 by a 16-ye
 
 ```bash
 python loan_checker.py
-Python calculator.py
+python calculator.py
 ```
 
 ## Built With
